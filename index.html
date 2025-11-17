@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesen Lernen - Reading Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Lesen Lernen 🎓</h1>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress"></div>
+        </div>
+        <div class="score-display">
+            <span id="score">Score: 0</span>
+        </div>
+        
+        <div id="quiz-container" class="quiz-container">
+            <div class="question-card" id="question-card">
+                <p class="instruction">Welcher Satz ist richtig? (Which sentence is correct?)</p>
+                <div class="question-image" id="question-image"></div>
+                <div class="options" id="options"></div>
+            </div>
+        </div>
+        
+        <div id="result-message" class="result-message"></div>
+        <button id="next-button" class="next-button hidden">Weiter (Next)</button>
+    </div>
+    
+    <canvas id="confetti-canvas"></canvas>
+    
+    <script src="confetti.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

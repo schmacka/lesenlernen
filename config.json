@@ -1,0 +1,21 @@
+{
+  "name": "Lesen Lernen - Reading Learning",
+  "version": "1.0.0",
+  "slug": "lesenlernen",
+  "description": "Reading learning app for German first-class children based on Einsteins Schwester books",
+  "arch": ["armhf", "armv7", "aarch64", "amd64", "i386"],
+  "startup": "application",
+  "boot": "auto",
+  "init": false,
+  "ports": {
+    "80/tcp": 8099
+  },
+  "ports_description": {
+    "80/tcp": "Web interface"
+  },
+  "webui": "http://[HOST]:[PORT:80]",
+  "panel_icon": "mdi:book-open-page-variant",
+  "options": {},
+  "schema": {},
+  "image": "schmacka/lesenlernen"
+}
