@@ -20,6 +20,9 @@ A fun and interactive reading learning application for German first-class childr
 Simply open `index.html` in a web browser:
 
 ```bash
+# Navigate to the add-on directory
+cd lesenlernen
+
 # Using Python's built-in server
 python3 -m http.server 8080
 
@@ -31,6 +34,9 @@ python3 -m http.server 8080
 Build and run the Docker container:
 
 ```bash
+# Navigate to the add-on directory
+cd lesenlernen
+
 # Build the image
 docker build -t lesenlernen .
 
@@ -42,10 +48,23 @@ docker run -d -p 8099:80 lesenlernen
 
 ### Home Assistant Add-on Installation 🏠
 
-1. Add this repository to your Home Assistant Add-on store
-2. Install the "Lesen Lernen" add-on
-3. Start the add-on
-4. Access via the Home Assistant web interface on port 8099
+1. **Add this repository to your Home Assistant**:
+   - Navigate to: **Settings** → **Add-ons** → **Add-on Store** → **⋮** (three dots menu) → **Repositories**
+   - Add: `https://github.com/schmacka/lesenlernen`
+   - Click **"Add"**
+
+2. **Install the add-on**:
+   - Refresh the Add-on Store
+   - Find **"Lesen Lernen - Reading Learning"** in the list
+   - Click on it and then click **"Install"**
+
+3. **Start the add-on**:
+   - Click **"Start"**
+   - Optionally enable **"Start on boot"** and **"Watchdog"**
+
+4. **Access the app**:
+   - Click **"Open Web UI"** button
+   - Or navigate to `http://[your-homeassistant]:8099`
 
 ## How It Works 🎮
 
@@ -78,15 +97,20 @@ This app helps children learn:
 ## File Structure 📁
 
 ```
-lesenlernen/
-├── index.html          # Main HTML structure
-├── style.css           # Styling and animations
-├── app.js              # Main application logic
-├── confetti.js         # Confetti animation system
-├── Dockerfile          # Docker configuration
-├── config.json         # Home Assistant add-on config
-├── .dockerignore       # Docker ignore file
-└── README.md           # This file
+lesenlernen/                    # Repository root
+├── lesenlernen/                # Home Assistant add-on directory
+│   ├── index.html              # Main HTML structure
+│   ├── style.css               # Styling and animations
+│   ├── app.js                  # Main application logic
+│   ├── confetti.js             # Confetti animation system
+│   ├── Dockerfile              # Docker configuration
+│   ├── config.json             # Add-on configuration
+│   ├── .dockerignore           # Docker ignore file
+│   └── README.md               # Add-on documentation
+├── repository.json             # Home Assistant repository config
+├── README.md                   # Main documentation (this file)
+├── DEPLOYMENT.md               # Deployment guide
+└── USAGE.md                    # Usage instructions
 ```
 
 ## Customization 🎨

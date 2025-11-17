@@ -37,6 +37,9 @@ Access at: `http://localhost:8080`
 
 ### Build and Run
 ```bash
+# Navigate to the add-on directory
+cd lesenlernen
+
 # Build the image
 docker build -t lesenlernen:latest .
 
@@ -61,13 +64,13 @@ docker rm lesenlernen
 ```
 
 ### Docker Compose
-Create a `docker-compose.yml`:
+Create a `docker-compose.yml` in the repository root:
 ```yaml
 version: '3.8'
 
 services:
   lesenlernen:
-    build: .
+    build: ./lesenlernen
     container_name: lesenlernen
     ports:
       - "8099:80"
@@ -85,14 +88,15 @@ docker-compose up -d
 
 1. **Add Repository**
    - Open Home Assistant
-   - Navigate to: Supervisor → Add-on Store → ⋮ (menu) → Repositories
+   - Navigate to: **Settings** → **Add-ons** → **Add-on Store** → **⋮** (three dots menu) → **Repositories**
    - Add: `https://github.com/schmacka/lesenlernen`
-   - Click "Add"
+   - Click **"Add"**
 
 2. **Install Add-on**
-   - Find "Lesen Lernen" in the add-on store
-   - Click "Install"
-   - Wait for installation to complete
+   - Refresh the Add-on Store if needed
+   - Find **"Lesen Lernen - Reading Learning"** in the add-on store
+   - Click on it and then click **"Install"**
+   - Wait for installation to complete (Home Assistant will build the Docker image)
 
 3. **Configure**
    - No configuration needed for basic use
