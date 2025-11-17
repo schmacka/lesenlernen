@@ -25,28 +25,34 @@ The app helps children:
 
 ### Option 1: Simple Browser (Easiest)
 1. Download all files from this repository
-2. Double-click on `index.html`
-3. The app will open in your default web browser
-4. No internet connection needed!
+2. Navigate to the `lesenlernen` folder
+3. Double-click on `index.html`
+4. The app will open in your default web browser
+5. No internet connection needed!
 
 ### Option 2: Local Web Server
 If double-clicking doesn't work, use a local web server:
 
 **Using Python (most computers have this):**
 ```bash
-# Open Terminal/Command Prompt in the app folder
+# Open Terminal/Command Prompt and navigate to the lesenlernen folder
+cd lesenlernen
 python3 -m http.server 8080
 # Then open your browser to: http://localhost:8080
 ```
 
 **Using Node.js:**
 ```bash
+cd lesenlernen
 npx http-server -p 8080
 # Then open your browser to: http://localhost:8080
 ```
 
 ### Option 3: Docker (For Tech-Savvy Users)
 ```bash
+# Navigate to the lesenlernen folder
+cd lesenlernen
+
 # Build the container
 docker build -t lesenlernen .
 
@@ -56,12 +62,13 @@ docker run -d -p 8099:80 lesenlernen
 # Open browser to: http://localhost:8099
 ```
 
-### Option 4: Home Assistant Add-on
-1. In Home Assistant, go to Supervisor → Add-on Store
-2. Add this repository
-3. Install "Lesen Lernen" add-on
-4. Start the add-on
-5. Access via the web interface on port 8099
+### Option 4: Home Assistant Add-on (Recommended)
+1. In Home Assistant, go to **Settings** → **Add-ons** → **Add-on Store**
+2. Click the three dots menu (⋮) → **Repositories**
+3. Add repository URL: `https://github.com/schmacka/lesenlernen`
+4. Find and install **"Lesen Lernen - Reading Learning"** add-on
+5. Start the add-on
+6. Click **"Open Web UI"** or access via port 8099
 
 ## Questions and Answers 💭
 
